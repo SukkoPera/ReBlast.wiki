@@ -14,7 +14,7 @@ Drehen Sie nun den Regler am Digiblaster so, dass der angezeigte Wert um die Zah
 Wollen Sie nur mit dem Digiblaster Musik hören, so sind keine weiteren Anschlüsse nötig. Die Ausgabe erfolgt überden SID und die SID Card. Möchten Sie Musik digitalisieren, so schließen Sie das beigelegte Kabel an den *Audio In* Eingang der SID Card und an den Kopfhörerausgang eines Walkmans, Recorders oder der Stereo Anlage an. Stellen Sie die Lautstärke zunächst auf Null. Verwenden Sie nur das beigelegte Kabel, da es gefahrlos beide Kanäle zusammenschaltet. Ein Verlängerungskabel kann jedoch zusätzlich benutzt werden.
 
 ## Software
-Zum Sampeln, Komponieren und Bearbeiten von Digis können Sie das beigelegte "Digital Composing Kit" von APOS verwenden. Eine Anleitung dieses Programms finden Sie auf der Main Disk, außerdem zu jedem Programmteil zwei Hilfsbildschirme. Starten Sie das Programm unter OS92 mit `la"*` oder sonst mit `load"*",8,1`. Sie können aber jeden einzelnen Programmteil auch mit DLOAD laden.
+Zum Sampeln, Komponieren und Bearbeiten von Digis können Sie das beigelegte "Digital Composing Kit" von APOS verwenden. Eine Anleitung dieses Programms finden Sie auf der Main Disk, außerdem zu jedem Programmteil zwei Hilfsbildschirme. Starten Sie das Programm unter OS92 mit `la"*` oder sonst mit `load"*",8,1`. Sie können aber jeden einzelnen Programmteil auch mit `DLOAD` laden.
 
 ## Für Profis und Programmierer
 Von dem Digiblaster werden folgende Adressen verwendet, die aus dem Adressbereich des SID stammen:
